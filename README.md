@@ -1,7 +1,5 @@
 # 想做的事挖掘室 · 一个帮你挖出「想做什么、擅长什么」的 AI 访谈 Skill
 
-> 适用于 **WorkBuddy / Trae work / 豆包工作 / Codex** 等支持 Skill 的 AI 客户端
-
 **"不知道自己想干啥"**？**"好像没什么特别擅长的"**？**"想转行但不知道往哪转"**？
 
 这个 skill 不问你想做什么——你答不出来才来的。它反过来问你**做过什么**：什么时候忘了时间、什么事别人觉得难你觉得简单、你酸过谁。
@@ -49,9 +47,9 @@
 
 ## 怎么装
 
-**先下载**本仓库（点右上角 `Code → Download ZIP`，或 `git clone`；也可以到 **Releases** 里直接下 `xiangzuodeshi-skill.zip`——Release 附件名只能用英文，解压后里面的文件夹是中文的 `zheshifu-想做的事挖掘室`）。
+把下载的 zip 直接丢给任意 AI Agent，说一句「帮我把这个 skill 装到 skills 目录里」，它会自己解开并装好。
 
-解压后把里面的 `zheshifu-想做的事挖掘室` 文件夹整个丢给任意 AI Agent，说「帮我把这个 skill 装到 skills 目录里」，它会自己搞定。WorkBuddy / Trae / 豆包 / Codex 均已验证可用。
+zip 从哪来：点右上角 `Code → Download ZIP`，或到 **Releases** 下 `xiangzuodeshi-skill.zip`（Release 附件名只能用英文，装好后的文件夹是中文的 `zheshifu-想做的事挖掘室`）。
 
 ---
 
@@ -82,7 +80,6 @@
 研究育儿和搞钱
 
 - 抖音 /小红书/视频号：喆师傅
-- 微信：zhesifu
 
 
 如果这个 skill 帮到了你，点个 Star ⭐ 或转发给同样迷茫的朋友，就是对我最大的支持。
