@@ -49,9 +49,9 @@
 
 ## 怎么装
 
-**先下载**本仓库（点右上角 `Code → Download ZIP`，或 `git clone`；也可以到 **Releases** 里直接下 `xiangzuodeshi-skill.zip`）。
+**先下载**本仓库（点右上角 `Code → Download ZIP`，或 `git clone`；也可以到 **Releases** 里直接下 `zheshifu-想做的事挖掘室.zip`）。
 
-解压后把里面的 `xiangzuodeshi-skill` 文件夹整个丢给任意 AI Agent，说「帮我把这个 skill 装到 skills 目录里」，它会自己搞定。WorkBuddy / Trae / 豆包 / Codex 均已验证可用。
+解压后把里面的 `zheshifu-想做的事挖掘室` 文件夹整个丢给任意 AI Agent，说「帮我把这个 skill 装到 skills 目录里」，它会自己搞定。WorkBuddy / Trae / 豆包 / Codex 均已验证可用。
 
 ---
 
