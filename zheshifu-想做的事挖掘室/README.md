@@ -91,7 +91,7 @@
 
 **装：**
 
-最省事的一招——把 `zheshifu-想做的事挖掘室.zip` 直接丢给任意 AI Agent，说「帮我把这个 skill 装到 skills 目录里」，它会自己搞定。
+最省事的一招——把 Release 里下载的 `xiangzuodeshi-skill.zip` 直接丢给任意 AI Agent，说「帮我把这个 skill 装到 skills 目录里」，它会自己搞定。
 
 想自己动手：
 1. 解压
